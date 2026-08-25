@@ -32,6 +32,12 @@ jobs:
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          # GitHub Pages has never been enabled on this repo, so the API
+          # returns 404 on a plain "get site" check. This tells the action
+          # to create the Pages site (configured for Actions builds) if it
+          # doesn't exist yet, instead of failing.
+          enablement: true
 
       - name: Determine base path
         id: base
