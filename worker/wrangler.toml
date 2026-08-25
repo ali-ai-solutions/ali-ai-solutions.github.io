@@ -1,0 +1,14 @@
+name = "ali-ai-contact-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Non-secret config. Set ALLOWED_ORIGIN to your GitHub Pages URL(s), comma-separated,
+# e.g. "https://username.github.io" or "https://username.github.io,http://localhost:5173"
+ALLOWED_ORIGIN = "http://localhost:5173"
+CONTACT_TO = "alijoyiaofficial.pk@gmail.com"
+# Must be a sender address on a domain verified in Resend.
+CONTACT_FROM = "Ali AI <inquiries@yourdomain.com>"
+
+# RESEND_API_KEY is a secret — do NOT put it here.
+# Set it with: npx wrangler secret put RESEND_API_KEY

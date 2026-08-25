@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#fefdfb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#fefdfb"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="600" cy="255" r="90" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="600" cy="255" r="30" fill="#ea580c"/>
+  <circle cx="600" cy="140" r="7" fill="#f97316"/>
+  <circle cx="740" cy="255" r="7" fill="#f97316"/>
+  <circle cx="600" cy="370" r="7" fill="#f97316"/>
+  <circle cx="460" cy="255" r="7" fill="#f97316"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="700" fill="#18140f">ALI AI Solutions</text>
+  <text x="600" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#6b645a">AI Consultant &amp; AI Solutions Specialist</text>
+</svg>
